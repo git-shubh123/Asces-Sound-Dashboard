@@ -1,60 +1,60 @@
-1.🎧 Asces Sound Products Performance Dashboard:
+# 🎧 **Asces Sound Products Performance Dashboard**
 
-A performance-focused Power BI dashboard built to deliver deep insights into sales, customer behavior, and profitability trends for Asces Sound—a premium audio equipment brand. The dashboard enables leadership to monitor year-over-year performance, customer segmentation, and discount impact to guide strategic decision-making.
+---
 
-2.🔍 Project Purpose:
+## 🔍 **Project Purpose**
 
-This dashboard was developed to empower business leaders with a comprehensive view of Asces Sound’s sales performance across regions, customer types, and discount tiers. It transforms raw transactional data into actionable intelligence—enabling data-driven pricing decisions, customer targeting, and operational alignment.
+This **Power BI dashboard** was built to provide **deep insights** into sales, customer behavior, and profitability for **Asces Sound**, a premium audio equipment brand. The dashboard transforms raw transactional data into **actionable intelligence**, enabling leaders to monitor **year-over-year performance**, analyze **customer segmentation**, and assess the **impact of discounts**. This empowers them to make data-driven pricing decisions, optimize customer targeting, and align operational strategy.
 
-3.🛠 Tech Stack:
+---
 
-Developed using:
+## 🛠 **Tech Stack**
 
-📊 Power BI Desktop – End-to-end development and visualization platform
+The dashboard was developed using a comprehensive tech stack:
 
-📂 Power Query – For transforming, shaping, and preparing structured data
+* **Power BI Desktop**: The core platform for end-to-end development and visualization.
+* **Power Query**: Used for transforming, shaping, and preparing structured data for analysis.
+* **DAX (Data Analysis Expressions)**: Utilized for calculating **Year-over-Year (YoY) growth**, profit analysis, and conditional logic.
+* **Data Modeling**: A **star schema** was created with relationships among **Date**, **Customer**, **Discount**, and **Product** dimensions.
+* **File Format**: The dashboard was saved as a **.pbit (Power BI Template)** for reusable deployment.
 
-🧠 DAX (Data Analysis Expressions) – Used for calculating YoY growth, profit analysis, and conditional logic
+---
 
-📈 Data Modeling – Star schema with relationships among Date, Customer, Discount, and Product dimensions
+## 📊 **Data Source**
 
-📁 File Format – .pbit (Power BI Template) for reusable deployment
+The data comes from a **simulated Excel dataset** designed to mimic real-world commercial data for **Asces Sound**. It includes:
+* Monthly sales and profit values
+* Customer types (**Creator, Enterprise, Education**, etc.)
+* Discount band classifications
+* Regional performance breakdown
 
-4.📊 Data Source:
+All data was carefully modeled and prepared using **Power BI** to support advanced business analysis.
 
-Source: Simulated Excel dataset designed for this project.
-The file mimics real-world commercial data for Asces Sound and contains:
-Monthly sales and profit values,Customer types (Creator, Enterprise, Education, etc.),Discount band classifications,Regional breakdown of performance
+---
 
-All data was modeled and prepared for advanced business analysis using Power BI.
+## 🎯 **Goal of the Dashboard**
 
-5.🎯 Goal of the Dashboard: 
+The primary goal was to create an **executive-level, interactive dashboard** that visualizes key trends in **revenue and profit** across various customer segments and geographic markets. A major focus was to assess how different **discounting strategies** impact overall profitability and unit sales.
 
-To develop an executive-level, interactive dashboard that visualizes revenue and profit trends across customer segments, geographic markets, and time periods—while assessing the impact of discounting strategies on profitability and unit sales.
+---
 
-6.💡 Features & Highlights:
+## 💡 **Features & Highlights**
 
-a. KPI Cards (Top Panel)
-Showcase key year-over-year metrics, such as profit growth and units sold, giving decision-makers a high-level snapshot of business momentum.
+The dashboard includes a range of powerful visuals and features:
 
-b. Revenue by Country (Bar Tiles)
-Highlights top-performing markets—helping regional teams identify strengths and prioritize resources.
+* **KPI Cards (Top Panel)**: Provides a high-level snapshot of business momentum with key **year-over-year metrics** like **profit growth** and **units sold**.
+* **Revenue by Country (Bar Tiles)**: Highlights **top-performing markets**, helping regional teams identify strengths and prioritize resources effectively.
+* **Revenue Trend by Year and Month (Column Chart)**: Visualizes **seasonal performance** and **growth patterns** over two years, allowing the business to spot trends, spikes, and dips.
+* **Customer Type Breakdown (Tabular View)**: Enables direct comparison of performance across customer segments to identify which groups are **driving or diluting profitability**.
+* **Discount Band Analysis (Donut Chart)**: Illustrates the distribution of **high, medium, low, and no discount sales**, providing insights into the effectiveness of pricing strategies.
+* **Product Branding Section**: Highlights flagship microphone models, connecting product identity with performance analytics.
 
-c. Revenue Trend by Year and Month (Column Chart)
-Visualizes seasonal performance and growth patterns over two years, allowing the business to detect spikes, dips, and long-term trends.
+---
 
-d. Customer Type Breakdown (Tabular View)
-Enables performance comparison across customer segments, surfacing which groups are driving or diluting profitability.
+## 💼 **Business Impact & Outcomes**
 
-e. Discount Band Analysis (Donut Chart)
-Illustrates the distribution of high, medium, low, and no discount sales—providing insights into pricing strategy effectiveness and margin control.
+This dashboard has provided **strategic visibility** into the core drivers of Asces Sound’s commercial performance. By clearly identifying which customer types and discount bands are most profitable, it supports **smarter promotional planning**, **optimized pricing strategies**, and **improved customer segmentation**. The dashboard replaces fragmented reporting with a **unified, visually intuitive platform**, enhancing cross-functional alignment between sales, finance, and product teams and leading to more informed, agile, and **profitable business decisions**.
 
-f. Product Branding Section
-Showcases flagship microphone models and their positioning—connecting product identity with performance analytics.
-
-7.💼 Business Impact & Outcomes:
-
-This dashboard delivered strategic visibility into the key drivers of Asces Sound’s commercial performance. By identifying which customer types and discount bands contribute most to revenue or erode margins, the dashboard supports smarter promotional planning, optimized pricing strategies, and customer segmentation efforts. It replaces fragmented reporting with a unified, visually intuitive platform—enhancing cross-functional alignment between sales, finance, and product teams. As a result, it equips Asces Sound to make more informed, agile, and profitable business decisions.
 
 8.Screenshot/Demo:
 ![Dashboard preview](https://github.com/itzVidit/Asces-Sound-Dashboard/blob/main/Asces%20Sound%20Products.png)
